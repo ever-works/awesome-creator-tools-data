@@ -1,0 +1,12 @@
+name: "fromband"
+description: "fromband gives musicians an artist page where they sell music, merch and fan memberships, list concerts, festivals and other shows with booking links, and share it all as one link in bio. Freemium: the free plan takes a 10% fee on sales; paid artist plans from $9.99 a month take none."
+source_url: "https://from.band/"
+category: "Digital-Product Storefronts"
+tags:
+  - "freemium"
+  - "digital-downloads"
+  - "memberships"
+  - "link-in-bio"
+icon_url: "https://icons.duckduckgo.com/ip3/from.band.ico"
+markdown: "## Pricing\n\nFreemium (free for listeners and artists; paid artist plans).\n\n## Links\n\n- Website: <https://from.band/>\n"
+updated_at: "2026-12-09 03:15"
