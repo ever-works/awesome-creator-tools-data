@@ -92,3 +92,7 @@
   name: "Google"
 - id: conversion-tracking
   name: "Conversion Tracking"
+- id: instagram
+  name: "Instagram"
+- id: social-analytics
+  name: "Social Analytics"
