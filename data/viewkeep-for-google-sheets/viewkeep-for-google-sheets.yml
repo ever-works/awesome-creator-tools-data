@@ -1,0 +1,9 @@
+name: "Viewkeep for Google Sheets"
+description: "Viewkeep puts channel and video stats from YouTube into Google Sheets and takes a snapshot every day: subscribers, views and videos per channel, and views, likes and comments per video. A Growth tab charts each channel over time. Add your own channel in one click or paste any public channel, video, Short or playlist. Trial of 30 uses or 14 days, then $9.99/mo or $99/yr per person."
+source_url: "https://addons.greatwork.company/sheets-youtube-stats"
+category: "Creator Analytics"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Pricing\n\nTrial of 30 uses or 14 days, no card needed. Then $9.99 per month or $99 per year per person. Team plan $29.99 per month or $299 per year for everyone on a company domain.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-youtube-stats>\n- Pricing: <https://addons.greatwork.company/sheets-youtube-stats>\n"
+updated_at: "2026-12-16 08:38"
