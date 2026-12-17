@@ -3,7 +3,8 @@ description: "Viewkeep puts channel and video stats from YouTube into Google She
 source_url: "https://addons.greatwork.company/sheets-youtube-stats"
 category: "Creator Analytics"
 tags:
-  - "freemium"
-icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
-markdown: "## Pricing\n\nTrial of 30 uses or 14 days, no card needed. Then $9.99 per month or $99 per year per person. Team plan $29.99 per month or $299 per year for everyone on a company domain.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-youtube-stats>\n- Pricing: <https://addons.greatwork.company/sheets-youtube-stats>\n"
+  - "paid"
+  - "social-analytics"
+icon_url: "https://addons.greatwork.company/sheets-youtube-stats/icon-128.png"
+markdown: "## Pricing\n\nTrial of 30 uses or 14 days, no card needed. Then $9.99 per month or $99 per year per person. Team plan $29.99 per month or $299 per year for everyone on a company domain.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-youtube-stats>\n- Pricing: <https://addons.greatwork.company/sheets-youtube-stats#pricing>\n"
 updated_at: "2026-12-16 08:38"
