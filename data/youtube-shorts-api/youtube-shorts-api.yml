@@ -1,0 +1,11 @@
+name: "YouTube Shorts API"
+description: "Returns the Shorts from a YouTube channel's Shorts tab, or from direct Short links, as JSON with views, likes, comments, publish time, duration, hashtags and channel stats, sorted by newest, popular or oldest and filterable by date. Useful for checking which Shorts formats and topics perform. Runs on Apify over REST or a remote MCP server for AI agents. It is an unofficial API, not a YouTube product."
+source_url: "https://alphaosint.com/sources/youtube-shorts-api/"
+category: "Creator Analytics"
+tags:
+  - "api"
+  - "paid"
+  - "social-analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/alphaosint.com.ico"
+markdown: "## Pricing\n\nPaid. Pay per Short on your own Apify account; Apify's free monthly credit covers light use.\n\n## Links\n\n- Website: <https://alphaosint.com/sources/youtube-shorts-api/>\n- API and current prices: <https://apify.com/johnvc/youtube-shorts-api>\n"
+updated_at: "2026-12-19 23:48"
