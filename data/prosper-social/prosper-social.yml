@@ -1,0 +1,12 @@
+name: "Prosper Social"
+description: "French-language social platform for creators based in Paris, combining posts, articles, newsletters and podcasts with paid subscriptions, single sales and tips. Publishing is free and there are no ads. Takes an 8% commission on creator revenue plus payment processing fees."
+source_url: "https://prosper-social.com/"
+category: "Memberships & Subscriptions"
+tags:
+  - "freemium"
+  - "paid-subscriptions"
+  - "email-newsletters"
+  - "tips"
+icon_url: "https://icons.duckduckgo.com/ip3/prosper-social.com.ico"
+markdown: "## Overview\n\nProsper Social is a French-language social platform for creators, run by Prosper Social SAS in Paris. Creators publish posts, articles, newsletters, podcasts, lives and collections, each sent by email to their subscribers, and choose what is free or paid: subscriptions, single articles or episodes, paid collections and tips. There are no ads. A read-only MCP connector lets Claude read a creator's statistics, subscribers and content.\n\n## Pricing\n\nFreemium. Free to publish; 8% commission on creator revenue plus payment processing fees.\n\n## Links\n\n- Website: <https://prosper-social.com/>\n- Documentation: <https://hub.prosper-social.com/>\n"
+updated_at: "2026-12-20 10:50"
