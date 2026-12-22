@@ -1,0 +1,10 @@
+name: "Deallocated Objects"
+description: "Deallocated Objects is Jake Marsh's blog about building software. It started in 2010 with iOS development (Objective-C, open source libraries, Xcode, WWDC) and design, and now covers whatever Jake is digging into: Apple, developer tools, security incidents and AI agents. Every post has a Markdown copy."
+source_url: "https://deallocatedobjects.com"
+category: "Creator Analytics"
+tags:
+  - "free"
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/deallocatedobjects.com.ico"
+markdown: "## Pricing\n\nNothing is for sale. Every post is readable on the site, in the feeds and by email.\n\n## Links\n\n- Website: <https://deallocatedobjects.com>\n- Pricing: <https://deallocatedobjects.com>\n"
+updated_at: "2026-12-22 21:12"
