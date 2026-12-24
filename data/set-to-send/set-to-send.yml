@@ -1,0 +1,12 @@
+name: "Set to Send"
+description: "Schedules Bluesky and Pinterest posts from one calendar for one flat price. Free plan: 10 posts a month."
+source_url: "https://settosend.com/"
+category: "Creator Analytics"
+tags:
+  - "freemium"
+  - "api"
+  - "social-analytics"
+  - "creator-economy"
+icon_url: "https://settosend.com/icon.svg"
+markdown: "## Overview\n\nSet to Send is a social media scheduler for Bluesky and Pinterest. You write a post once, adjust it for each account, and plan it in a calendar or queue in your own time zone. It has post analytics, a REST API, signed webhooks and an MCP server.\n\n## Pricing\n\nThe free plan covers 10 posts a month with every feature and needs no card. The paid plan is $9 a month or $90 a year, with unlimited posts and unlimited Bluesky and Pinterest accounts.\n\n## Links\n\n- [Website](https://settosend.com)\n- [Pricing](https://settosend.com/pricing)\n- [Developer docs](https://settosend.com/developers)\n"
+updated_at: "2026-12-24 18:20"
